@@ -1,11 +1,11 @@
-# Hi 👋, I'm Ishika Patidar
+# Hi , I'm Ishika Patidar
 
-### B.Tech CSE Student | Java Developer | DSA | SQL |Currently Learning: Spring Boot 
+## B.Tech CSE Student | Java Developer | DSA | SQL |Currently Learning: Spring Boot 
 
 I'm a Computer Science student focused on Java development,
 problem solving, backend development and building real-world applications.
 
-## 👩‍💻 About Me
+##  About Me
 
 - 🎓 B.Tech Computer Science & Engineering Student
 - ☕ Learning Java and Spring Boot
@@ -15,7 +15,7 @@ problem solving, backend development and building real-world applications.
 - 🚀 Building real-world projects
 - 💼 Looking for Java Developer / Software Developer internships
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 ### Languages
 Java | Python | JavaScript | SQL
@@ -35,7 +35,7 @@ HTML | CSS | JavaScript | React.js
 ### Tools
 Git | GitHub | Maven | Postman | VS Code
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Spring Boot
 - REST APIs
@@ -44,7 +44,7 @@ Git | GitHub | Maven | Postman | VS Code
 - SQL
 - Backend Development
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 Coming soon...
 
