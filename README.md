@@ -7,13 +7,13 @@ problem solving, backend development and building real-world applications.
 
 ##  About Me
 
-- 🎓 B.Tech Computer Science & Engineering Student
-- ☕ Learning Java and Spring Boot
-- 🧩 Practicing Data Structures & Algorithms
-- 🗄️ Learning SQL and Database Management
-- 🌐 Exploring Full-Stack Development
-- 🚀 Building real-world projects
-- 💼 Looking for Java Developer / Software Developer internships
+-  B.Tech Computer Science & Engineering Student
+-  Learning Java and Spring Boot
+-  Practicing Data Structures & Algorithms
+-  Learning SQL and Database Management
+-  Exploring Full-Stack Development
+-  Building real-world projects
+-  Looking for Java Developer / Software Developer internships
 
 ##  Technical Skills
 
